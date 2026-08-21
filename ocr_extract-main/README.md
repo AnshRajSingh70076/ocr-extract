@@ -28,7 +28,7 @@ Ensure you have Python (for backend) and Node.js/npm (for frontend) installed on
 
 1.  Clone the main repository:
     ```bash
-    git clone [https://github.com/aditya25042005/ocr_extract.git](https://github.com/aditya25042005/ocr_extract.git)
+    git clone https://github.com/AnshRajSingh70076/ocr-extract.git
     ```
 
 ### 2. Frontend Setup (using `frontend/reg2`)
@@ -37,7 +37,7 @@ The frontend is built using React/Vite.
 
 | Step | Command | Description |
 | :--- | :--- | :--- |
-| **Navigate** | `cd ocr_extract/frontend/reg_form2` | Move into the frontend directory. |
+| **Navigate** | `cd ocr-extract/ocr_extract-main/frontend/reg_form2` | Move into the frontend directory. |
 | **Install** | `npm install` or `npm i` | Install all necessary Node modules. |
 | **Run** | `npm run dev` or `yarn dev` | Start the development server (e.g., at `http://localhost:5173`). |
 
@@ -47,7 +47,7 @@ The backend is a Django project.
 
 | Step | Command | Description |
 | :--- | :--- | :--- |
-| **Navigate** | `cd ocr_extract/backend` | Move into the backend directory. |
+| **Navigate** | `cd ocr-extract/ocr_extract-main/backend` | Move into the backend directory. |
 | **Virtual Env** | `python -m venv venv` | Create a Python virtual environment. |
 | **Activate (Mac/Linux)** | `source venv/bin/activate` | Activate the environment on Mac/Linux. |
 | **Activate (Windows)** | `venv\Scripts\activate` | Activate the environment on Windows. |
